@@ -24,7 +24,7 @@ This project guesses if a person with diabetes will need to go back to the hospi
 ### Care Denied: what a Medicare denial letter means
 **The problem:** When a Medicare plan says no to care, families have to work out what the letter means and what to do next.  
 This project explains some of those letters in plain words: what the letter says, what to do next, who to call, and which federal rule applies. An AI agent searches the federal Medicare rules. Then ordinary code checks its answer and removes any quote that doesn't match the rule word for word. It covers five kinds of refusals and turns away the rest, with places to call. It was tested on made-up letters. One test of 40 letters found 2 serious mistakes, and the limit was zero. After fixes, a new test of 40 fresh letters sorted all 40 correctly, and AI reviewers found no serious mistakes. It still sometimes removes harmless sentences. This is a practice project, not medical or legal advice. No clinicians, lawyers or families have tested it yet.  
-`Python` `MCP` `Claude` · Code is not shared
+`Python` `MCP` `Claude` · [Demo](https://claude.ai/artifact/UhGaWHZWHyZ41iqdQipV22) · Code is not shared
 
 ## Team projects
 
