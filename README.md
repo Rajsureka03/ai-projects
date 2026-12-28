@@ -13,8 +13,8 @@ A chat prototype that catches personal information before it reaches an AI model
 `Python` `Gradio` `LangChain` · [Code](https://github.com/Rajsureka03/piiguard)
 
 ### MedLabel RAG
-Answers medication questions from public FDA drug labels, with citations.  
-`LangChain` `Chroma` `Anthropic` `FastAPI` · Code is private
+This one is not finished. One day it should answer questions about medicine using only the official U.S. medicine labels, and show where each answer came from. Right now it can only save the labels and cut them into parts.  
+`Python` · Code is private
 
 ### Hospital Return Guess: can people check the computer?
 **The problem:** A computer can guess who might need to go back to the hospital. But people need to see why, and be able to say "I don't agree."  
