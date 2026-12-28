@@ -16,6 +16,11 @@ A chat prototype that catches personal information before it reaches an AI model
 Answers medication questions from public FDA drug labels, with citations.  
 `LangChain` `Chroma` `Anthropic` `FastAPI` · Code is private
 
+### Hospital Return Guess: can people check the computer?
+**The problem:** A computer can guess who might need to go back to the hospital. But people need to see why, and be able to say "I don't agree."  
+This project guesses if a person with diabetes will need to go back to the hospital within 30 days. It says why in short sentences. You make your own guess first, then you can say if you agree. It learned from old hospital records from 1999 to 2008, with no names. It is only okay at guessing. Pick one person who went back and one who didn't. It gives the higher score to the right one about 65 times out of 100. Flipping a coin would get 50. There is also an AI that can say the reasons in other words, and a checker that looks for mistakes. In a test with made-up sentences written by AI, the checker caught all 160 bad ones. But it also said no to 33 out of 100 good ones. So the page uses ready-made sentences unless you ask for the AI. This is a practice project. Don't use it for real health choices. Doctors and nurses have not tried it yet.  
+`Python` `scikit-learn` `Ollama` · Code is not shared
+
 ## Team projects
 
 ### PII-Strike: a privacy redesign for Claude
